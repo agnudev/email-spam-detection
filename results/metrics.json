@@ -1,0 +1,42 @@
+{
+  "dataset": "UCI SMS Spam Collection",
+  "records_after_deduplication": 5169,
+  "class_counts": {
+    "ham": 4516,
+    "spam": 653
+  },
+  "train_size": 4135,
+  "test_size": 1034,
+  "split": "80/20 stratified; random_state=42",
+  "accuracy": 0.9777562862669246,
+  "spam_precision": 0.9090909090909091,
+  "spam_recall": 0.916030534351145,
+  "spam_f1": 0.9125475285171103,
+  "classification_report": {
+    "ham": {
+      "precision": 0.9878048780487805,
+      "recall": 0.9867109634551495,
+      "f1-score": 0.9872576177285318,
+      "support": 903.0
+    },
+    "spam": {
+      "precision": 0.9090909090909091,
+      "recall": 0.916030534351145,
+      "f1-score": 0.9125475285171103,
+      "support": 131.0
+    },
+    "accuracy": 0.9777562862669246,
+    "macro avg": {
+      "precision": 0.9484478935698448,
+      "recall": 0.9513707489031473,
+      "f1-score": 0.949902573122821,
+      "support": 1034.0
+    },
+    "weighted avg": {
+      "precision": 0.9778324119622417,
+      "recall": 0.9777562862669246,
+      "f1-score": 0.9777924130025201,
+      "support": 1034.0
+    }
+  }
+}
